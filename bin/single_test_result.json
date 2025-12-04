@@ -1,0 +1,11 @@
+{
+  "connection": {
+    "test_type": "connection_load",
+    "total_clients": 200,
+    "duration": 30,
+    "connected": 200,
+    "failed": 0,
+    "success_rate": 100.0,
+    "elapsed_time": 31.97953510284424
+  }
+}

@@ -1,0 +1,10 @@
+2025-12-02 17:20:36,700 - INFO - Starting connection load test: 200 clients, 30 seconds
+2025-12-02 17:21:08,693 - INFO - Connection load test completed in 31.99 seconds
+2025-12-02 17:21:08,694 - INFO - Stats: {'connected': 200, 'disconnected': 200}
+2025-12-02 17:21:08,694 - INFO - Test result saved to single_test_result.json
+2025-12-02 17:21:08,694 - INFO - Test completed
+2025-12-02 17:23:04,386 - INFO - Starting connection load test: 200 clients, 30 seconds
+2025-12-02 17:23:36,366 - INFO - Connection load test completed in 31.98 seconds
+2025-12-02 17:23:36,366 - INFO - Stats: {'connected': 200, 'disconnected': 200}
+2025-12-02 17:23:36,367 - INFO - Test result saved to single_test_result.json
+2025-12-02 17:23:36,367 - INFO - Test completed

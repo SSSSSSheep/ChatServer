@@ -1,0 +1,792 @@
+20251202 09:20:36.701268Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#1] from 127.0.0.1:55228 - TcpServer.cc:80
+20251202 09:20:36.701432Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#2] from 127.0.0.1:55240 - TcpServer.cc:80
+20251202 09:20:36.701532Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#3] from 127.0.0.1:55256 - TcpServer.cc:80
+20251202 09:20:36.701596Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#4] from 127.0.0.1:55258 - TcpServer.cc:80
+20251202 09:20:36.701714Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#5] from 127.0.0.1:55274 - TcpServer.cc:80
+20251202 09:20:36.703576Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#6] from 127.0.0.1:55284 - TcpServer.cc:80
+20251202 09:20:36.703592Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#7] from 127.0.0.1:55292 - TcpServer.cc:80
+20251202 09:20:36.703687Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#8] from 127.0.0.1:55304 - TcpServer.cc:80
+20251202 09:20:36.703909Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#9] from 127.0.0.1:55310 - TcpServer.cc:80
+20251202 09:20:36.703923Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#10] from 127.0.0.1:55316 - TcpServer.cc:80
+20251202 09:20:36.705057Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#11] from 127.0.0.1:55332 - TcpServer.cc:80
+20251202 09:20:36.806096Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#12] from 127.0.0.1:55344 - TcpServer.cc:80
+20251202 09:20:36.806140Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#13] from 127.0.0.1:55356 - TcpServer.cc:80
+20251202 09:20:36.806171Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#14] from 127.0.0.1:55364 - TcpServer.cc:80
+20251202 09:20:36.806551Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#15] from 127.0.0.1:55368 - TcpServer.cc:80
+20251202 09:20:36.806606Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#16] from 127.0.0.1:55374 - TcpServer.cc:80
+20251202 09:20:36.806759Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#17] from 127.0.0.1:55378 - TcpServer.cc:80
+20251202 09:20:36.806876Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#18] from 127.0.0.1:55384 - TcpServer.cc:80
+20251202 09:20:36.807199Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#19] from 127.0.0.1:55398 - TcpServer.cc:80
+20251202 09:20:36.807230Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#20] from 127.0.0.1:55408 - TcpServer.cc:80
+20251202 09:20:36.807337Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#21] from 127.0.0.1:55418 - TcpServer.cc:80
+20251202 09:20:36.908248Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#22] from 127.0.0.1:55426 - TcpServer.cc:80
+20251202 09:20:36.908294Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#23] from 127.0.0.1:55428 - TcpServer.cc:80
+20251202 09:20:36.908678Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#24] from 127.0.0.1:55444 - TcpServer.cc:80
+20251202 09:20:36.908714Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#25] from 127.0.0.1:55454 - TcpServer.cc:80
+20251202 09:20:36.909037Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#26] from 127.0.0.1:55460 - TcpServer.cc:80
+20251202 09:20:36.909117Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#27] from 127.0.0.1:55466 - TcpServer.cc:80
+20251202 09:20:36.909407Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#28] from 127.0.0.1:55482 - TcpServer.cc:80
+20251202 09:20:36.909444Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#29] from 127.0.0.1:55486 - TcpServer.cc:80
+20251202 09:20:36.909654Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#30] from 127.0.0.1:55494 - TcpServer.cc:80
+20251202 09:20:36.909883Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#31] from 127.0.0.1:55496 - TcpServer.cc:80
+20251202 09:20:37.011039Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#32] from 127.0.0.1:55504 - TcpServer.cc:80
+20251202 09:20:37.011080Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#33] from 127.0.0.1:55506 - TcpServer.cc:80
+20251202 09:20:37.011365Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#34] from 127.0.0.1:55524 - TcpServer.cc:80
+20251202 09:20:37.011420Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#35] from 127.0.0.1:55534 - TcpServer.cc:80
+20251202 09:20:37.011756Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#36] from 127.0.0.1:55540 - TcpServer.cc:80
+20251202 09:20:37.011900Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#37] from 127.0.0.1:55556 - TcpServer.cc:80
+20251202 09:20:37.011934Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#38] from 127.0.0.1:55562 - TcpServer.cc:80
+20251202 09:20:37.012518Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#39] from 127.0.0.1:55566 - TcpServer.cc:80
+20251202 09:20:37.013294Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#40] from 127.0.0.1:55578 - TcpServer.cc:80
+20251202 09:20:37.013314Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#41] from 127.0.0.1:55586 - TcpServer.cc:80
+20251202 09:20:37.114440Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#42] from 127.0.0.1:55592 - TcpServer.cc:80
+20251202 09:20:37.114552Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#43] from 127.0.0.1:55604 - TcpServer.cc:80
+20251202 09:20:37.114690Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#44] from 127.0.0.1:55616 - TcpServer.cc:80
+20251202 09:20:37.114733Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#45] from 127.0.0.1:55626 - TcpServer.cc:80
+20251202 09:20:37.114885Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#46] from 127.0.0.1:55630 - TcpServer.cc:80
+20251202 09:20:37.115262Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#47] from 127.0.0.1:55640 - TcpServer.cc:80
+20251202 09:20:37.115285Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#48] from 127.0.0.1:55650 - TcpServer.cc:80
+20251202 09:20:37.115384Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#49] from 127.0.0.1:55656 - TcpServer.cc:80
+20251202 09:20:37.115724Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#50] from 127.0.0.1:55668 - TcpServer.cc:80
+20251202 09:20:37.115872Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#51] from 127.0.0.1:55678 - TcpServer.cc:80
+20251202 09:20:37.216670Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#52] from 127.0.0.1:55690 - TcpServer.cc:80
+20251202 09:20:37.216847Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#53] from 127.0.0.1:55694 - TcpServer.cc:80
+20251202 09:20:37.217167Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#54] from 127.0.0.1:55702 - TcpServer.cc:80
+20251202 09:20:37.217186Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#55] from 127.0.0.1:55704 - TcpServer.cc:80
+20251202 09:20:37.217769Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#56] from 127.0.0.1:55710 - TcpServer.cc:80
+20251202 09:20:37.217853Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#57] from 127.0.0.1:55720 - TcpServer.cc:80
+20251202 09:20:37.217913Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#58] from 127.0.0.1:55734 - TcpServer.cc:80
+20251202 09:20:37.218253Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#59] from 127.0.0.1:55742 - TcpServer.cc:80
+20251202 09:20:37.218405Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#60] from 127.0.0.1:55748 - TcpServer.cc:80
+20251202 09:20:37.218468Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#61] from 127.0.0.1:55764 - TcpServer.cc:80
+20251202 09:20:37.319399Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#62] from 127.0.0.1:55770 - TcpServer.cc:80
+20251202 09:20:37.319490Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#63] from 127.0.0.1:55786 - TcpServer.cc:80
+20251202 09:20:37.319568Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#64] from 127.0.0.1:55800 - TcpServer.cc:80
+20251202 09:20:37.320167Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#65] from 127.0.0.1:55802 - TcpServer.cc:80
+20251202 09:20:37.320911Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#66] from 127.0.0.1:55810 - TcpServer.cc:80
+20251202 09:20:37.321156Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#67] from 127.0.0.1:55820 - TcpServer.cc:80
+20251202 09:20:37.321410Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#68] from 127.0.0.1:55814 - TcpServer.cc:80
+20251202 09:20:37.321440Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#69] from 127.0.0.1:55822 - TcpServer.cc:80
+20251202 09:20:37.321742Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#70] from 127.0.0.1:55832 - TcpServer.cc:80
+20251202 09:20:37.321820Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#71] from 127.0.0.1:55844 - TcpServer.cc:80
+20251202 09:20:37.422311Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#72] from 127.0.0.1:55848 - TcpServer.cc:80
+20251202 09:20:37.422667Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#73] from 127.0.0.1:55852 - TcpServer.cc:80
+20251202 09:20:37.422838Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#74] from 127.0.0.1:55860 - TcpServer.cc:80
+20251202 09:20:37.423113Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#75] from 127.0.0.1:55872 - TcpServer.cc:80
+20251202 09:20:37.423508Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#76] from 127.0.0.1:55876 - TcpServer.cc:80
+20251202 09:20:37.423557Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#77] from 127.0.0.1:55890 - TcpServer.cc:80
+20251202 09:20:37.423955Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#78] from 127.0.0.1:55892 - TcpServer.cc:80
+20251202 09:20:37.424073Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#79] from 127.0.0.1:55894 - TcpServer.cc:80
+20251202 09:20:37.424095Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#80] from 127.0.0.1:55902 - TcpServer.cc:80
+20251202 09:20:37.424345Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#81] from 127.0.0.1:55910 - TcpServer.cc:80
+20251202 09:20:37.525260Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#82] from 127.0.0.1:55928 - TcpServer.cc:80
+20251202 09:20:37.525307Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#83] from 127.0.0.1:55918 - TcpServer.cc:80
+20251202 09:20:37.525900Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#84] from 127.0.0.1:55930 - TcpServer.cc:80
+20251202 09:20:37.526134Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#85] from 127.0.0.1:55938 - TcpServer.cc:80
+20251202 09:20:37.526530Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#86] from 127.0.0.1:55952 - TcpServer.cc:80
+20251202 09:20:37.526689Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#87] from 127.0.0.1:55966 - TcpServer.cc:80
+20251202 09:20:37.526751Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#88] from 127.0.0.1:55982 - TcpServer.cc:80
+20251202 09:20:37.526926Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#89] from 127.0.0.1:55990 - TcpServer.cc:80
+20251202 09:20:37.527164Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#90] from 127.0.0.1:56006 - TcpServer.cc:80
+20251202 09:20:37.527187Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#91] from 127.0.0.1:56016 - TcpServer.cc:80
+20251202 09:20:37.628266Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#92] from 127.0.0.1:56028 - TcpServer.cc:80
+20251202 09:20:37.628477Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#93] from 127.0.0.1:56040 - TcpServer.cc:80
+20251202 09:20:37.628641Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#94] from 127.0.0.1:56050 - TcpServer.cc:80
+20251202 09:20:37.628658Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#95] from 127.0.0.1:56062 - TcpServer.cc:80
+20251202 09:20:37.628976Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#96] from 127.0.0.1:56072 - TcpServer.cc:80
+20251202 09:20:37.629067Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#97] from 127.0.0.1:56076 - TcpServer.cc:80
+20251202 09:20:37.629205Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#98] from 127.0.0.1:56088 - TcpServer.cc:80
+20251202 09:20:37.629429Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#99] from 127.0.0.1:56090 - TcpServer.cc:80
+20251202 09:20:37.629485Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#100] from 127.0.0.1:56102 - TcpServer.cc:80
+20251202 09:20:37.629634Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#101] from 127.0.0.1:56106 - TcpServer.cc:80
+20251202 09:20:37.730967Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#102] from 127.0.0.1:56116 - TcpServer.cc:80
+20251202 09:20:37.731031Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#103] from 127.0.0.1:56128 - TcpServer.cc:80
+20251202 09:20:37.731154Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#104] from 127.0.0.1:56140 - TcpServer.cc:80
+20251202 09:20:37.731225Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#105] from 127.0.0.1:56148 - TcpServer.cc:80
+20251202 09:20:37.731577Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#106] from 127.0.0.1:56160 - TcpServer.cc:80
+20251202 09:20:37.731740Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#107] from 127.0.0.1:56172 - TcpServer.cc:80
+20251202 09:20:37.732134Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#108] from 127.0.0.1:56182 - TcpServer.cc:80
+20251202 09:20:37.732217Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#109] from 127.0.0.1:56190 - TcpServer.cc:80
+20251202 09:20:37.732583Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#110] from 127.0.0.1:56206 - TcpServer.cc:80
+20251202 09:20:37.732730Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#111] from 127.0.0.1:56210 - TcpServer.cc:80
+20251202 09:20:37.834722Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#112] from 127.0.0.1:56214 - TcpServer.cc:80
+20251202 09:20:37.834765Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#113] from 127.0.0.1:56228 - TcpServer.cc:80
+20251202 09:20:37.834792Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#114] from 127.0.0.1:56234 - TcpServer.cc:80
+20251202 09:20:37.834837Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#115] from 127.0.0.1:56248 - TcpServer.cc:80
+20251202 09:20:37.834934Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#116] from 127.0.0.1:56252 - TcpServer.cc:80
+20251202 09:20:37.835286Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#117] from 127.0.0.1:56266 - TcpServer.cc:80
+20251202 09:20:37.835736Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#118] from 127.0.0.1:56278 - TcpServer.cc:80
+20251202 09:20:37.836446Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#119] from 127.0.0.1:56292 - TcpServer.cc:80
+20251202 09:20:37.836578Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#120] from 127.0.0.1:56306 - TcpServer.cc:80
+20251202 09:20:37.836628Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#121] from 127.0.0.1:56316 - TcpServer.cc:80
+20251202 09:20:37.937449Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#122] from 127.0.0.1:56332 - TcpServer.cc:80
+20251202 09:20:37.937553Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#123] from 127.0.0.1:56340 - TcpServer.cc:80
+20251202 09:20:37.938209Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#124] from 127.0.0.1:56338 - TcpServer.cc:80
+20251202 09:20:37.938898Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#125] from 127.0.0.1:56348 - TcpServer.cc:80
+20251202 09:20:37.939578Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#126] from 127.0.0.1:56350 - TcpServer.cc:80
+20251202 09:20:37.939657Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#127] from 127.0.0.1:56362 - TcpServer.cc:80
+20251202 09:20:37.939679Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#128] from 127.0.0.1:56378 - TcpServer.cc:80
+20251202 09:20:37.939789Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#129] from 127.0.0.1:56394 - TcpServer.cc:80
+20251202 09:20:37.940040Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#130] from 127.0.0.1:56406 - TcpServer.cc:80
+20251202 09:20:37.940063Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#131] from 127.0.0.1:56410 - TcpServer.cc:80
+20251202 09:20:38.040889Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#132] from 127.0.0.1:56416 - TcpServer.cc:80
+20251202 09:20:38.041063Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#133] from 127.0.0.1:56426 - TcpServer.cc:80
+20251202 09:20:38.041354Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#134] from 127.0.0.1:56428 - TcpServer.cc:80
+20251202 09:20:38.041948Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#135] from 127.0.0.1:56434 - TcpServer.cc:80
+20251202 09:20:38.041995Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#136] from 127.0.0.1:56436 - TcpServer.cc:80
+20251202 09:20:38.042597Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#137] from 127.0.0.1:56444 - TcpServer.cc:80
+20251202 09:20:38.042682Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#138] from 127.0.0.1:56460 - TcpServer.cc:80
+20251202 09:20:38.042811Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#139] from 127.0.0.1:56472 - TcpServer.cc:80
+20251202 09:20:38.042907Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#140] from 127.0.0.1:56480 - TcpServer.cc:80
+20251202 09:20:38.043045Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#141] from 127.0.0.1:56492 - TcpServer.cc:80
+20251202 09:20:38.144690Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#142] from 127.0.0.1:56504 - TcpServer.cc:80
+20251202 09:20:38.144727Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#143] from 127.0.0.1:56514 - TcpServer.cc:80
+20251202 09:20:38.144776Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#144] from 127.0.0.1:56518 - TcpServer.cc:80
+20251202 09:20:38.145262Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#145] from 127.0.0.1:56528 - TcpServer.cc:80
+20251202 09:20:38.145298Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#146] from 127.0.0.1:56540 - TcpServer.cc:80
+20251202 09:20:38.145349Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#147] from 127.0.0.1:56544 - TcpServer.cc:80
+20251202 09:20:38.145520Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#148] from 127.0.0.1:56550 - TcpServer.cc:80
+20251202 09:20:38.145756Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#149] from 127.0.0.1:56554 - TcpServer.cc:80
+20251202 09:20:38.145936Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#150] from 127.0.0.1:56568 - TcpServer.cc:80
+20251202 09:20:38.145961Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#151] from 127.0.0.1:56572 - TcpServer.cc:80
+20251202 09:20:38.247131Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#152] from 127.0.0.1:56584 - TcpServer.cc:80
+20251202 09:20:38.247377Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#153] from 127.0.0.1:56586 - TcpServer.cc:80
+20251202 09:20:38.247424Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#154] from 127.0.0.1:56602 - TcpServer.cc:80
+20251202 09:20:38.247735Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#155] from 127.0.0.1:56608 - TcpServer.cc:80
+20251202 09:20:38.247794Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#156] from 127.0.0.1:56618 - TcpServer.cc:80
+20251202 09:20:38.248076Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#157] from 127.0.0.1:56620 - TcpServer.cc:80
+20251202 09:20:38.248296Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#158] from 127.0.0.1:56632 - TcpServer.cc:80
+20251202 09:20:38.248377Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#159] from 127.0.0.1:56636 - TcpServer.cc:80
+20251202 09:20:38.248403Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#160] from 127.0.0.1:56644 - TcpServer.cc:80
+20251202 09:20:38.249007Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#161] from 127.0.0.1:56660 - TcpServer.cc:80
+20251202 09:20:38.350273Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#162] from 127.0.0.1:56662 - TcpServer.cc:80
+20251202 09:20:38.350300Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#163] from 127.0.0.1:56666 - TcpServer.cc:80
+20251202 09:20:38.350995Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#164] from 127.0.0.1:56672 - TcpServer.cc:80
+20251202 09:20:38.351471Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#165] from 127.0.0.1:56688 - TcpServer.cc:80
+20251202 09:20:38.351811Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#166] from 127.0.0.1:56680 - TcpServer.cc:80
+20251202 09:20:38.352350Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#167] from 127.0.0.1:56692 - TcpServer.cc:80
+20251202 09:20:38.352770Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#168] from 127.0.0.1:56708 - TcpServer.cc:80
+20251202 09:20:38.352794Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#169] from 127.0.0.1:56716 - TcpServer.cc:80
+20251202 09:20:38.353049Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#170] from 127.0.0.1:56728 - TcpServer.cc:80
+20251202 09:20:38.353129Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#171] from 127.0.0.1:56730 - TcpServer.cc:80
+20251202 09:20:38.454294Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#172] from 127.0.0.1:56740 - TcpServer.cc:80
+20251202 09:20:38.454460Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#173] from 127.0.0.1:56750 - TcpServer.cc:80
+20251202 09:20:38.454615Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#174] from 127.0.0.1:56756 - TcpServer.cc:80
+20251202 09:20:38.454804Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#175] from 127.0.0.1:56772 - TcpServer.cc:80
+20251202 09:20:38.454916Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#176] from 127.0.0.1:56788 - TcpServer.cc:80
+20251202 09:20:38.455479Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#177] from 127.0.0.1:56796 - TcpServer.cc:80
+20251202 09:20:38.455615Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#178] from 127.0.0.1:56812 - TcpServer.cc:80
+20251202 09:20:38.455948Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#179] from 127.0.0.1:56820 - TcpServer.cc:80
+20251202 09:20:38.456170Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#180] from 127.0.0.1:56822 - TcpServer.cc:80
+20251202 09:20:38.456827Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#181] from 127.0.0.1:56830 - TcpServer.cc:80
+20251202 09:20:38.558726Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#182] from 127.0.0.1:56840 - TcpServer.cc:80
+20251202 09:20:38.559231Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#183] from 127.0.0.1:56856 - TcpServer.cc:80
+20251202 09:20:38.559263Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#184] from 127.0.0.1:56860 - TcpServer.cc:80
+20251202 09:20:38.559746Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#185] from 127.0.0.1:56872 - TcpServer.cc:80
+20251202 09:20:38.559821Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#186] from 127.0.0.1:56890 - TcpServer.cc:80
+20251202 09:20:38.559960Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#187] from 127.0.0.1:56900 - TcpServer.cc:80
+20251202 09:20:38.560082Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#188] from 127.0.0.1:56904 - TcpServer.cc:80
+20251202 09:20:38.560267Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#189] from 127.0.0.1:56888 - TcpServer.cc:80
+20251202 09:20:38.560317Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#190] from 127.0.0.1:56912 - TcpServer.cc:80
+20251202 09:20:38.560747Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#191] from 127.0.0.1:56916 - TcpServer.cc:80
+20251202 09:20:38.662107Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#192] from 127.0.0.1:56922 - TcpServer.cc:80
+20251202 09:20:38.662146Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#193] from 127.0.0.1:56938 - TcpServer.cc:80
+20251202 09:20:38.663248Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#194] from 127.0.0.1:56952 - TcpServer.cc:80
+20251202 09:20:38.663863Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#195] from 127.0.0.1:56954 - TcpServer.cc:80
+20251202 09:20:38.663972Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#196] from 127.0.0.1:56966 - TcpServer.cc:80
+20251202 09:20:38.664116Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#197] from 127.0.0.1:56974 - TcpServer.cc:80
+20251202 09:20:38.664507Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#198] from 127.0.0.1:56984 - TcpServer.cc:80
+20251202 09:20:38.664888Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#199] from 127.0.0.1:56994 - TcpServer.cc:80
+20251202 09:20:38.664952Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#200] from 127.0.0.1:56996 - TcpServer.cc:80
+20251202 09:21:06.708937Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#2 - TcpServer.cc:109
+20251202 09:21:06.709286Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#4 - TcpServer.cc:109
+20251202 09:21:06.709294Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#9 - TcpServer.cc:109
+20251202 09:21:06.709456Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#3 - TcpServer.cc:109
+20251202 09:21:06.709478Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#6 - TcpServer.cc:109
+20251202 09:21:06.709638Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#5 - TcpServer.cc:109
+20251202 09:21:06.729939Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#1 - TcpServer.cc:109
+20251202 09:21:06.733961Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#7 - TcpServer.cc:109
+20251202 09:21:06.733980Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#8 - TcpServer.cc:109
+20251202 09:21:06.733986Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#10 - TcpServer.cc:109
+20251202 09:21:06.734252Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#11 - TcpServer.cc:109
+20251202 09:21:06.809450Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#12 - TcpServer.cc:109
+20251202 09:21:06.809463Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#15 - TcpServer.cc:109
+20251202 09:21:06.833498Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#14 - TcpServer.cc:109
+20251202 09:21:06.833508Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#16 - TcpServer.cc:109
+20251202 09:21:06.833513Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#20 - TcpServer.cc:109
+20251202 09:21:06.833573Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#18 - TcpServer.cc:109
+20251202 09:21:06.833757Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#17 - TcpServer.cc:109
+20251202 09:21:06.833763Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#13 - TcpServer.cc:109
+20251202 09:21:06.833900Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#21 - TcpServer.cc:109
+20251202 09:21:06.833965Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#19 - TcpServer.cc:109
+20251202 09:21:06.910504Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#29 - TcpServer.cc:109
+20251202 09:21:06.910561Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#23 - TcpServer.cc:109
+20251202 09:21:06.931003Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#24 - TcpServer.cc:109
+20251202 09:21:06.938558Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#22 - TcpServer.cc:109
+20251202 09:21:06.938582Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#26 - TcpServer.cc:109
+20251202 09:21:06.938668Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#30 - TcpServer.cc:109
+20251202 09:21:06.939038Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#25 - TcpServer.cc:109
+20251202 09:21:06.939043Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#27 - TcpServer.cc:109
+20251202 09:21:06.939194Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#28 - TcpServer.cc:109
+20251202 09:21:06.939200Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#31 - TcpServer.cc:109
+20251202 09:21:07.012373Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#34 - TcpServer.cc:109
+20251202 09:21:07.035022Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#36 - TcpServer.cc:109
+20251202 09:21:07.035032Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#37 - TcpServer.cc:109
+20251202 09:21:07.037631Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#32 - TcpServer.cc:109
+20251202 09:21:07.041465Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#35 - TcpServer.cc:109
+20251202 09:21:07.041471Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#39 - TcpServer.cc:109
+20251202 09:21:07.041472Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#38 - TcpServer.cc:109
+20251202 09:21:07.041474Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#33 - TcpServer.cc:109
+20251202 09:21:07.041477Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#40 - TcpServer.cc:109
+20251202 09:21:07.041933Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#41 - TcpServer.cc:109
+20251202 09:21:07.133901Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#51 - TcpServer.cc:109
+20251202 09:21:07.141797Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#44 - TcpServer.cc:109
+20251202 09:21:07.145445Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#42 - TcpServer.cc:109
+20251202 09:21:07.145454Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#49 - TcpServer.cc:109
+20251202 09:21:07.145473Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#45 - TcpServer.cc:109
+20251202 09:21:07.145498Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#43 - TcpServer.cc:109
+20251202 09:21:07.145628Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#48 - TcpServer.cc:109
+20251202 09:21:07.145672Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#47 - TcpServer.cc:109
+20251202 09:21:07.145675Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#50 - TcpServer.cc:109
+20251202 09:21:07.145936Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#46 - TcpServer.cc:109
+20251202 09:21:07.220567Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#56 - TcpServer.cc:109
+20251202 09:21:07.220592Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#54 - TcpServer.cc:109
+20251202 09:21:07.220715Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#59 - TcpServer.cc:109
+20251202 09:21:07.245751Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#60 - TcpServer.cc:109
+20251202 09:21:07.245807Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#55 - TcpServer.cc:109
+20251202 09:21:07.245872Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#57 - TcpServer.cc:109
+20251202 09:21:07.247234Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#58 - TcpServer.cc:109
+20251202 09:21:07.247247Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#52 - TcpServer.cc:109
+20251202 09:21:07.247703Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#53 - TcpServer.cc:109
+20251202 09:21:07.247706Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#61 - TcpServer.cc:109
+20251202 09:21:07.345312Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#64 - TcpServer.cc:109
+20251202 09:21:07.345326Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#62 - TcpServer.cc:109
+20251202 09:21:07.345452Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#71 - TcpServer.cc:109
+20251202 09:21:07.345526Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#70 - TcpServer.cc:109
+20251202 09:21:07.349992Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#66 - TcpServer.cc:109
+20251202 09:21:07.350015Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#68 - TcpServer.cc:109
+20251202 09:21:07.350055Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#63 - TcpServer.cc:109
+20251202 09:21:07.350059Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#65 - TcpServer.cc:109
+20251202 09:21:07.350075Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#69 - TcpServer.cc:109
+20251202 09:21:07.350079Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#67 - TcpServer.cc:109
+20251202 09:21:07.425898Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#78 - TcpServer.cc:109
+20251202 09:21:07.425925Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#72 - TcpServer.cc:109
+20251202 09:21:07.426100Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#80 - TcpServer.cc:109
+20251202 09:21:07.448442Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#79 - TcpServer.cc:109
+20251202 09:21:07.448451Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#81 - TcpServer.cc:109
+20251202 09:21:07.449704Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#73 - TcpServer.cc:109
+20251202 09:21:07.453828Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#77 - TcpServer.cc:109
+20251202 09:21:07.453882Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#74 - TcpServer.cc:109
+20251202 09:21:07.453888Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#76 - TcpServer.cc:109
+20251202 09:21:07.454112Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#75 - TcpServer.cc:109
+20251202 09:21:07.531375Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#89 - TcpServer.cc:109
+20251202 09:21:07.531388Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#82 - TcpServer.cc:109
+20251202 09:21:07.553888Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#90 - TcpServer.cc:109
+20251202 09:21:07.553897Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#83 - TcpServer.cc:109
+20251202 09:21:07.554047Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#88 - TcpServer.cc:109
+20251202 09:21:07.556366Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#86 - TcpServer.cc:109
+20251202 09:21:07.556433Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#84 - TcpServer.cc:109
+20251202 09:21:07.556449Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#85 - TcpServer.cc:109
+20251202 09:21:07.556483Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#91 - TcpServer.cc:109
+20251202 09:21:07.556504Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#87 - TcpServer.cc:109
+20251202 09:21:07.637788Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#93 - TcpServer.cc:109
+20251202 09:21:07.637815Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#94 - TcpServer.cc:109
+20251202 09:21:07.656784Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#92 - TcpServer.cc:109
+20251202 09:21:07.656792Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#97 - TcpServer.cc:109
+20251202 09:21:07.656863Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#100 - TcpServer.cc:109
+20251202 09:21:07.657986Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#96 - TcpServer.cc:109
+20251202 09:21:07.657999Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#98 - TcpServer.cc:109
+20251202 09:21:07.658002Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#99 - TcpServer.cc:109
+20251202 09:21:07.658013Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#95 - TcpServer.cc:109
+20251202 09:21:07.658015Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#101 - TcpServer.cc:109
+20251202 09:21:07.733927Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#108 - TcpServer.cc:109
+20251202 09:21:07.733958Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#106 - TcpServer.cc:109
+20251202 09:21:07.760149Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#104 - TcpServer.cc:109
+20251202 09:21:07.760159Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#111 - TcpServer.cc:109
+20251202 09:21:07.760302Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#107 - TcpServer.cc:109
+20251202 09:21:07.761434Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#110 - TcpServer.cc:109
+20251202 09:21:07.761482Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#103 - TcpServer.cc:109
+20251202 09:21:07.761520Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#105 - TcpServer.cc:109
+20251202 09:21:07.761651Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#109 - TcpServer.cc:109
+20251202 09:21:07.761664Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#102 - TcpServer.cc:109
+20251202 09:21:07.841833Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#114 - TcpServer.cc:109
+20251202 09:21:07.841890Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#121 - TcpServer.cc:109
+20251202 09:21:07.842038Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#120 - TcpServer.cc:109
+20251202 09:21:07.864560Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#117 - TcpServer.cc:109
+20251202 09:21:07.864568Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#112 - TcpServer.cc:109
+20251202 09:21:07.865746Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#119 - TcpServer.cc:109
+20251202 09:21:07.865752Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#116 - TcpServer.cc:109
+20251202 09:21:07.865792Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#118 - TcpServer.cc:109
+20251202 09:21:07.865796Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#113 - TcpServer.cc:109
+20251202 09:21:07.865883Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#115 - TcpServer.cc:109
+20251202 09:21:07.946451Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#126 - TcpServer.cc:109
+20251202 09:21:07.946479Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#129 - TcpServer.cc:109
+20251202 09:21:07.946569Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#131 - TcpServer.cc:109
+20251202 09:21:07.964932Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#125 - TcpServer.cc:109
+20251202 09:21:07.964938Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#124 - TcpServer.cc:109
+20251202 09:21:07.965878Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#122 - TcpServer.cc:109
+20251202 09:21:07.969525Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#123 - TcpServer.cc:109
+20251202 09:21:07.969529Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#127 - TcpServer.cc:109
+20251202 09:21:07.969572Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#128 - TcpServer.cc:109
+20251202 09:21:07.969695Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#130 - TcpServer.cc:109
+20251202 09:21:08.049300Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#132 - TcpServer.cc:109
+20251202 09:21:08.049328Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#140 - TcpServer.cc:109
+20251202 09:21:08.049420Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#135 - TcpServer.cc:109
+20251202 09:21:08.069877Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#139 - TcpServer.cc:109
+20251202 09:21:08.069887Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#133 - TcpServer.cc:109
+20251202 09:21:08.069892Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#136 - TcpServer.cc:109
+20251202 09:21:08.070009Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#137 - TcpServer.cc:109
+20251202 09:21:08.072045Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#138 - TcpServer.cc:109
+20251202 09:21:08.072050Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#134 - TcpServer.cc:109
+20251202 09:21:08.072120Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#141 - TcpServer.cc:109
+20251202 09:21:08.146013Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#145 - TcpServer.cc:109
+20251202 09:21:08.172476Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#147 - TcpServer.cc:109
+20251202 09:21:08.172489Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#144 - TcpServer.cc:109
+20251202 09:21:08.172595Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#150 - TcpServer.cc:109
+20251202 09:21:08.173526Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#149 - TcpServer.cc:109
+20251202 09:21:08.173561Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#146 - TcpServer.cc:109
+20251202 09:21:08.173566Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#151 - TcpServer.cc:109
+20251202 09:21:08.173924Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#142 - TcpServer.cc:109
+20251202 09:21:08.173943Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#143 - TcpServer.cc:109
+20251202 09:21:08.174131Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#148 - TcpServer.cc:109
+20251202 09:21:08.252178Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#156 - TcpServer.cc:109
+20251202 09:21:08.252213Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#159 - TcpServer.cc:109
+20251202 09:21:08.252239Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#158 - TcpServer.cc:109
+20251202 09:21:08.261787Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#157 - TcpServer.cc:109
+20251202 09:21:08.261814Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#161 - TcpServer.cc:109
+20251202 09:21:08.277979Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#153 - TcpServer.cc:109
+20251202 09:21:08.277989Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#152 - TcpServer.cc:109
+20251202 09:21:08.278052Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#160 - TcpServer.cc:109
+20251202 09:21:08.278186Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#154 - TcpServer.cc:109
+20251202 09:21:08.278293Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#155 - TcpServer.cc:109
+20251202 09:21:08.373011Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#169 - TcpServer.cc:109
+20251202 09:21:08.373060Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#162 - TcpServer.cc:109
+20251202 09:21:08.373215Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#170 - TcpServer.cc:109
+20251202 09:21:08.381476Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#167 - TcpServer.cc:109
+20251202 09:21:08.381498Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#163 - TcpServer.cc:109
+20251202 09:21:08.381791Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#165 - TcpServer.cc:109
+20251202 09:21:08.381811Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#164 - TcpServer.cc:109
+20251202 09:21:08.381816Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#166 - TcpServer.cc:109
+20251202 09:21:08.383536Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#171 - TcpServer.cc:109
+20251202 09:21:08.383681Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#168 - TcpServer.cc:109
+20251202 09:21:08.471869Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#179 - TcpServer.cc:109
+20251202 09:21:08.471882Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#173 - TcpServer.cc:109
+20251202 09:21:08.471998Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#181 - TcpServer.cc:109
+20251202 09:21:08.481874Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#174 - TcpServer.cc:109
+20251202 09:21:08.481908Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#175 - TcpServer.cc:109
+20251202 09:21:08.481930Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#172 - TcpServer.cc:109
+20251202 09:21:08.485668Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#177 - TcpServer.cc:109
+20251202 09:21:08.485675Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#178 - TcpServer.cc:109
+20251202 09:21:08.485679Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#180 - TcpServer.cc:109
+20251202 09:21:08.485694Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#176 - TcpServer.cc:109
+20251202 09:21:08.564908Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#186 - TcpServer.cc:109
+20251202 09:21:08.564918Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#187 - TcpServer.cc:109
+20251202 09:21:08.565080Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#189 - TcpServer.cc:109
+20251202 09:21:08.565098Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#182 - TcpServer.cc:109
+20251202 09:21:08.590044Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#188 - TcpServer.cc:109
+20251202 09:21:08.590069Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#183 - TcpServer.cc:109
+20251202 09:21:08.590073Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#191 - TcpServer.cc:109
+20251202 09:21:08.590075Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#190 - TcpServer.cc:109
+20251202 09:21:08.590098Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#185 - TcpServer.cc:109
+20251202 09:21:08.590867Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#184 - TcpServer.cc:109
+20251202 09:21:08.674753Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#196 - TcpServer.cc:109
+20251202 09:21:08.674766Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#193 - TcpServer.cc:109
+20251202 09:21:08.689504Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#192 - TcpServer.cc:109
+20251202 09:21:08.692709Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#200 - TcpServer.cc:109
+20251202 09:21:08.692731Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#194 - TcpServer.cc:109
+20251202 09:21:08.692736Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#199 - TcpServer.cc:109
+20251202 09:21:08.693591Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#195 - TcpServer.cc:109
+20251202 09:21:08.693770Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#198 - TcpServer.cc:109
+20251202 09:21:08.693788Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#197 - TcpServer.cc:109
+20251202 09:23:04.386962Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#201] from 127.0.0.1:37914 - TcpServer.cc:80
+20251202 09:23:04.387204Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#202] from 127.0.0.1:37924 - TcpServer.cc:80
+20251202 09:23:04.387216Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#203] from 127.0.0.1:37938 - TcpServer.cc:80
+20251202 09:23:04.387311Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#204] from 127.0.0.1:37940 - TcpServer.cc:80
+20251202 09:23:04.387494Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#205] from 127.0.0.1:37950 - TcpServer.cc:80
+20251202 09:23:04.387531Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#206] from 127.0.0.1:37966 - TcpServer.cc:80
+20251202 09:23:04.387682Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#207] from 127.0.0.1:37972 - TcpServer.cc:80
+20251202 09:23:04.388015Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#208] from 127.0.0.1:37982 - TcpServer.cc:80
+20251202 09:23:04.388848Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#209] from 127.0.0.1:37990 - TcpServer.cc:80
+20251202 09:23:04.388906Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#210] from 127.0.0.1:38002 - TcpServer.cc:80
+20251202 09:23:04.389034Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#211] from 127.0.0.1:38006 - TcpServer.cc:80
+20251202 09:23:04.490049Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#212] from 127.0.0.1:38018 - TcpServer.cc:80
+20251202 09:23:04.490220Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#213] from 127.0.0.1:38028 - TcpServer.cc:80
+20251202 09:23:04.490236Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#214] from 127.0.0.1:38044 - TcpServer.cc:80
+20251202 09:23:04.490443Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#215] from 127.0.0.1:38056 - TcpServer.cc:80
+20251202 09:23:04.490675Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#216] from 127.0.0.1:38072 - TcpServer.cc:80
+20251202 09:23:04.490829Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#217] from 127.0.0.1:38076 - TcpServer.cc:80
+20251202 09:23:04.491154Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#218] from 127.0.0.1:38086 - TcpServer.cc:80
+20251202 09:23:04.491578Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#219] from 127.0.0.1:38088 - TcpServer.cc:80
+20251202 09:23:04.491632Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#220] from 127.0.0.1:38096 - TcpServer.cc:80
+20251202 09:23:04.491698Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#221] from 127.0.0.1:38112 - TcpServer.cc:80
+20251202 09:23:04.592656Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#222] from 127.0.0.1:38124 - TcpServer.cc:80
+20251202 09:23:04.592718Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#223] from 127.0.0.1:38136 - TcpServer.cc:80
+20251202 09:23:04.592896Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#224] from 127.0.0.1:38142 - TcpServer.cc:80
+20251202 09:23:04.593043Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#225] from 127.0.0.1:38144 - TcpServer.cc:80
+20251202 09:23:04.593293Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#226] from 127.0.0.1:38156 - TcpServer.cc:80
+20251202 09:23:04.593533Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#227] from 127.0.0.1:38160 - TcpServer.cc:80
+20251202 09:23:04.593549Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#228] from 127.0.0.1:38162 - TcpServer.cc:80
+20251202 09:23:04.593768Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#229] from 127.0.0.1:38178 - TcpServer.cc:80
+20251202 09:23:04.594007Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#230] from 127.0.0.1:38192 - TcpServer.cc:80
+20251202 09:23:04.594184Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#231] from 127.0.0.1:38194 - TcpServer.cc:80
+20251202 09:23:04.694946Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#232] from 127.0.0.1:38206 - TcpServer.cc:80
+20251202 09:23:04.695132Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#233] from 127.0.0.1:38218 - TcpServer.cc:80
+20251202 09:23:04.695359Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#234] from 127.0.0.1:38224 - TcpServer.cc:80
+20251202 09:23:04.695754Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#235] from 127.0.0.1:38234 - TcpServer.cc:80
+20251202 09:23:04.695899Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#236] from 127.0.0.1:38246 - TcpServer.cc:80
+20251202 09:23:04.695923Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#237] from 127.0.0.1:38250 - TcpServer.cc:80
+20251202 09:23:04.696121Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#238] from 127.0.0.1:38258 - TcpServer.cc:80
+20251202 09:23:04.696508Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#239] from 127.0.0.1:38262 - TcpServer.cc:80
+20251202 09:23:04.696518Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#240] from 127.0.0.1:38266 - TcpServer.cc:80
+20251202 09:23:04.696781Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#241] from 127.0.0.1:38270 - TcpServer.cc:80
+20251202 09:23:04.797795Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#242] from 127.0.0.1:38272 - TcpServer.cc:80
+20251202 09:23:04.797826Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#243] from 127.0.0.1:38284 - TcpServer.cc:80
+20251202 09:23:04.797975Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#244] from 127.0.0.1:38294 - TcpServer.cc:80
+20251202 09:23:04.798140Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#245] from 127.0.0.1:38306 - TcpServer.cc:80
+20251202 09:23:04.798599Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#246] from 127.0.0.1:38318 - TcpServer.cc:80
+20251202 09:23:04.798735Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#247] from 127.0.0.1:38324 - TcpServer.cc:80
+20251202 09:23:04.799053Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#248] from 127.0.0.1:38338 - TcpServer.cc:80
+20251202 09:23:04.799213Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#249] from 127.0.0.1:38342 - TcpServer.cc:80
+20251202 09:23:04.799473Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#250] from 127.0.0.1:38358 - TcpServer.cc:80
+20251202 09:23:04.799504Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#251] from 127.0.0.1:38360 - TcpServer.cc:80
+20251202 09:23:04.900898Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#252] from 127.0.0.1:38362 - TcpServer.cc:80
+20251202 09:23:04.901128Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#253] from 127.0.0.1:38374 - TcpServer.cc:80
+20251202 09:23:04.901168Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#254] from 127.0.0.1:38384 - TcpServer.cc:80
+20251202 09:23:04.901472Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#255] from 127.0.0.1:38386 - TcpServer.cc:80
+20251202 09:23:04.901762Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#256] from 127.0.0.1:38394 - TcpServer.cc:80
+20251202 09:23:04.901812Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#257] from 127.0.0.1:38406 - TcpServer.cc:80
+20251202 09:23:04.902021Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#258] from 127.0.0.1:38422 - TcpServer.cc:80
+20251202 09:23:04.902082Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#259] from 127.0.0.1:38428 - TcpServer.cc:80
+20251202 09:23:04.902203Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#260] from 127.0.0.1:38430 - TcpServer.cc:80
+20251202 09:23:04.902370Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#261] from 127.0.0.1:38436 - TcpServer.cc:80
+20251202 09:23:05.003428Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#262] from 127.0.0.1:38450 - TcpServer.cc:80
+20251202 09:23:05.003461Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#263] from 127.0.0.1:38454 - TcpServer.cc:80
+20251202 09:23:05.004067Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#264] from 127.0.0.1:38470 - TcpServer.cc:80
+20251202 09:23:05.004153Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#265] from 127.0.0.1:38476 - TcpServer.cc:80
+20251202 09:23:05.004452Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#266] from 127.0.0.1:38492 - TcpServer.cc:80
+20251202 09:23:05.004690Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#267] from 127.0.0.1:38498 - TcpServer.cc:80
+20251202 09:23:05.004997Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#268] from 127.0.0.1:38510 - TcpServer.cc:80
+20251202 09:23:05.005236Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#269] from 127.0.0.1:38512 - TcpServer.cc:80
+20251202 09:23:05.005354Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#270] from 127.0.0.1:38522 - TcpServer.cc:80
+20251202 09:23:05.005373Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#271] from 127.0.0.1:38528 - TcpServer.cc:80
+20251202 09:23:05.106188Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#272] from 127.0.0.1:38540 - TcpServer.cc:80
+20251202 09:23:05.106480Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#273] from 127.0.0.1:38552 - TcpServer.cc:80
+20251202 09:23:05.106637Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#274] from 127.0.0.1:38566 - TcpServer.cc:80
+20251202 09:23:05.106659Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#275] from 127.0.0.1:38572 - TcpServer.cc:80
+20251202 09:23:05.107134Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#276] from 127.0.0.1:38584 - TcpServer.cc:80
+20251202 09:23:05.107150Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#277] from 127.0.0.1:38590 - TcpServer.cc:80
+20251202 09:23:05.107441Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#278] from 127.0.0.1:38592 - TcpServer.cc:80
+20251202 09:23:05.107708Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#279] from 127.0.0.1:38608 - TcpServer.cc:80
+20251202 09:23:05.107720Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#280] from 127.0.0.1:38610 - TcpServer.cc:80
+20251202 09:23:05.107966Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#281] from 127.0.0.1:38624 - TcpServer.cc:80
+20251202 09:23:05.209028Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#282] from 127.0.0.1:38646 - TcpServer.cc:80
+20251202 09:23:05.209057Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#283] from 127.0.0.1:38630 - TcpServer.cc:80
+20251202 09:23:05.209536Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#284] from 127.0.0.1:38660 - TcpServer.cc:80
+20251202 09:23:05.209567Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#285] from 127.0.0.1:38668 - TcpServer.cc:80
+20251202 09:23:05.209796Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#286] from 127.0.0.1:38682 - TcpServer.cc:80
+20251202 09:23:05.209941Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#287] from 127.0.0.1:38696 - TcpServer.cc:80
+20251202 09:23:05.210517Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#288] from 127.0.0.1:38700 - TcpServer.cc:80
+20251202 09:23:05.210612Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#289] from 127.0.0.1:38702 - TcpServer.cc:80
+20251202 09:23:05.210634Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#290] from 127.0.0.1:38714 - TcpServer.cc:80
+20251202 09:23:05.210809Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#291] from 127.0.0.1:38728 - TcpServer.cc:80
+20251202 09:23:05.311989Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#292] from 127.0.0.1:38742 - TcpServer.cc:80
+20251202 09:23:05.312037Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#293] from 127.0.0.1:38754 - TcpServer.cc:80
+20251202 09:23:05.312206Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#294] from 127.0.0.1:38756 - TcpServer.cc:80
+20251202 09:23:05.312589Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#295] from 127.0.0.1:38762 - TcpServer.cc:80
+20251202 09:23:05.312669Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#296] from 127.0.0.1:38764 - TcpServer.cc:80
+20251202 09:23:05.312755Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#297] from 127.0.0.1:38766 - TcpServer.cc:80
+20251202 09:23:05.312989Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#298] from 127.0.0.1:38770 - TcpServer.cc:80
+20251202 09:23:05.313189Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#299] from 127.0.0.1:38776 - TcpServer.cc:80
+20251202 09:23:05.313336Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#300] from 127.0.0.1:38782 - TcpServer.cc:80
+20251202 09:23:05.313424Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#301] from 127.0.0.1:38790 - TcpServer.cc:80
+20251202 09:23:05.414935Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#302] from 127.0.0.1:38802 - TcpServer.cc:80
+20251202 09:23:05.414964Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#303] from 127.0.0.1:38810 - TcpServer.cc:80
+20251202 09:23:05.415501Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#304] from 127.0.0.1:38826 - TcpServer.cc:80
+20251202 09:23:05.415560Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#305] from 127.0.0.1:38828 - TcpServer.cc:80
+20251202 09:23:05.415630Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#306] from 127.0.0.1:38840 - TcpServer.cc:80
+20251202 09:23:05.415728Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#307] from 127.0.0.1:38852 - TcpServer.cc:80
+20251202 09:23:05.415925Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#308] from 127.0.0.1:38858 - TcpServer.cc:80
+20251202 09:23:05.416581Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#309] from 127.0.0.1:38874 - TcpServer.cc:80
+20251202 09:23:05.416605Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#310] from 127.0.0.1:38890 - TcpServer.cc:80
+20251202 09:23:05.416622Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#311] from 127.0.0.1:38898 - TcpServer.cc:80
+20251202 09:23:05.517559Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#312] from 127.0.0.1:38910 - TcpServer.cc:80
+20251202 09:23:05.517584Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#313] from 127.0.0.1:38916 - TcpServer.cc:80
+20251202 09:23:05.517606Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#314] from 127.0.0.1:38928 - TcpServer.cc:80
+20251202 09:23:05.517663Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#315] from 127.0.0.1:38930 - TcpServer.cc:80
+20251202 09:23:05.518067Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#316] from 127.0.0.1:38946 - TcpServer.cc:80
+20251202 09:23:05.518543Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#317] from 127.0.0.1:38954 - TcpServer.cc:80
+20251202 09:23:05.518552Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#318] from 127.0.0.1:38966 - TcpServer.cc:80
+20251202 09:23:05.518726Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#319] from 127.0.0.1:38968 - TcpServer.cc:80
+20251202 09:23:05.518760Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#320] from 127.0.0.1:38974 - TcpServer.cc:80
+20251202 09:23:05.518953Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#321] from 127.0.0.1:38984 - TcpServer.cc:80
+20251202 09:23:05.619536Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#322] from 127.0.0.1:38996 - TcpServer.cc:80
+20251202 09:23:05.619623Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#323] from 127.0.0.1:38990 - TcpServer.cc:80
+20251202 09:23:05.619649Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#324] from 127.0.0.1:39006 - TcpServer.cc:80
+20251202 09:23:05.619947Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#325] from 127.0.0.1:39020 - TcpServer.cc:80
+20251202 09:23:05.620113Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#326] from 127.0.0.1:39028 - TcpServer.cc:80
+20251202 09:23:05.620327Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#327] from 127.0.0.1:39036 - TcpServer.cc:80
+20251202 09:23:05.620452Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#328] from 127.0.0.1:39048 - TcpServer.cc:80
+20251202 09:23:05.620906Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#329] from 127.0.0.1:39052 - TcpServer.cc:80
+20251202 09:23:05.620970Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#330] from 127.0.0.1:39062 - TcpServer.cc:80
+20251202 09:23:05.621035Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#331] from 127.0.0.1:39076 - TcpServer.cc:80
+20251202 09:23:05.722087Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#332] from 127.0.0.1:39084 - TcpServer.cc:80
+20251202 09:23:05.722130Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#333] from 127.0.0.1:39098 - TcpServer.cc:80
+20251202 09:23:05.722142Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#334] from 127.0.0.1:39112 - TcpServer.cc:80
+20251202 09:23:05.722301Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#335] from 127.0.0.1:39122 - TcpServer.cc:80
+20251202 09:23:05.722715Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#336] from 127.0.0.1:39128 - TcpServer.cc:80
+20251202 09:23:05.722866Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#337] from 127.0.0.1:39138 - TcpServer.cc:80
+20251202 09:23:05.723014Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#338] from 127.0.0.1:39152 - TcpServer.cc:80
+20251202 09:23:05.723288Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#339] from 127.0.0.1:39166 - TcpServer.cc:80
+20251202 09:23:05.723362Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#340] from 127.0.0.1:39174 - TcpServer.cc:80
+20251202 09:23:05.723445Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#341] from 127.0.0.1:39190 - TcpServer.cc:80
+20251202 09:23:05.824406Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#342] from 127.0.0.1:39202 - TcpServer.cc:80
+20251202 09:23:05.824625Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#343] from 127.0.0.1:39210 - TcpServer.cc:80
+20251202 09:23:05.824837Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#344] from 127.0.0.1:39224 - TcpServer.cc:80
+20251202 09:23:05.824854Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#345] from 127.0.0.1:39238 - TcpServer.cc:80
+20251202 09:23:05.825324Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#346] from 127.0.0.1:39254 - TcpServer.cc:80
+20251202 09:23:05.825625Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#347] from 127.0.0.1:39256 - TcpServer.cc:80
+20251202 09:23:05.825805Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#348] from 127.0.0.1:39266 - TcpServer.cc:80
+20251202 09:23:05.825952Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#349] from 127.0.0.1:39268 - TcpServer.cc:80
+20251202 09:23:05.825988Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#350] from 127.0.0.1:39272 - TcpServer.cc:80
+20251202 09:23:05.826164Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#351] from 127.0.0.1:39274 - TcpServer.cc:80
+20251202 09:23:05.927277Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#352] from 127.0.0.1:39280 - TcpServer.cc:80
+20251202 09:23:05.927325Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#353] from 127.0.0.1:39286 - TcpServer.cc:80
+20251202 09:23:05.927351Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#354] from 127.0.0.1:39300 - TcpServer.cc:80
+20251202 09:23:05.927751Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#355] from 127.0.0.1:39304 - TcpServer.cc:80
+20251202 09:23:05.927924Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#356] from 127.0.0.1:39306 - TcpServer.cc:80
+20251202 09:23:05.927999Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#357] from 127.0.0.1:39320 - TcpServer.cc:80
+20251202 09:23:05.928205Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#358] from 127.0.0.1:39330 - TcpServer.cc:80
+20251202 09:23:05.928348Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#359] from 127.0.0.1:39332 - TcpServer.cc:80
+20251202 09:23:05.928500Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#360] from 127.0.0.1:39340 - TcpServer.cc:80
+20251202 09:23:05.928759Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#361] from 127.0.0.1:39342 - TcpServer.cc:80
+20251202 09:23:06.029591Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#362] from 127.0.0.1:39354 - TcpServer.cc:80
+20251202 09:23:06.029725Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#363] from 127.0.0.1:39368 - TcpServer.cc:80
+20251202 09:23:06.029973Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#364] from 127.0.0.1:39372 - TcpServer.cc:80
+20251202 09:23:06.030004Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#365] from 127.0.0.1:39378 - TcpServer.cc:80
+20251202 09:23:06.030201Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#366] from 127.0.0.1:39390 - TcpServer.cc:80
+20251202 09:23:06.030392Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#367] from 127.0.0.1:39406 - TcpServer.cc:80
+20251202 09:23:06.030646Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#368] from 127.0.0.1:39412 - TcpServer.cc:80
+20251202 09:23:06.030709Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#369] from 127.0.0.1:39424 - TcpServer.cc:80
+20251202 09:23:06.030824Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#370] from 127.0.0.1:39432 - TcpServer.cc:80
+20251202 09:23:06.030981Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#371] from 127.0.0.1:39434 - TcpServer.cc:80
+20251202 09:23:06.132569Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#372] from 127.0.0.1:39444 - TcpServer.cc:80
+20251202 09:23:06.132723Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#373] from 127.0.0.1:39446 - TcpServer.cc:80
+20251202 09:23:06.132736Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#374] from 127.0.0.1:39458 - TcpServer.cc:80
+20251202 09:23:06.132746Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#375] from 127.0.0.1:39460 - TcpServer.cc:80
+20251202 09:23:06.133060Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#376] from 127.0.0.1:39470 - TcpServer.cc:80
+20251202 09:23:06.133174Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#377] from 127.0.0.1:39482 - TcpServer.cc:80
+20251202 09:23:06.133342Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#378] from 127.0.0.1:39496 - TcpServer.cc:80
+20251202 09:23:06.133388Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#379] from 127.0.0.1:39508 - TcpServer.cc:80
+20251202 09:23:06.133512Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#380] from 127.0.0.1:39518 - TcpServer.cc:80
+20251202 09:23:06.133596Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#381] from 127.0.0.1:39532 - TcpServer.cc:80
+20251202 09:23:06.234453Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#382] from 127.0.0.1:39540 - TcpServer.cc:80
+20251202 09:23:06.234500Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#383] from 127.0.0.1:39544 - TcpServer.cc:80
+20251202 09:23:06.234647Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#384] from 127.0.0.1:39552 - TcpServer.cc:80
+20251202 09:23:06.235047Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#385] from 127.0.0.1:39568 - TcpServer.cc:80
+20251202 09:23:06.235198Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#386] from 127.0.0.1:39574 - TcpServer.cc:80
+20251202 09:23:06.235258Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#387] from 127.0.0.1:39576 - TcpServer.cc:80
+20251202 09:23:06.235434Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#388] from 127.0.0.1:39580 - TcpServer.cc:80
+20251202 09:23:06.235529Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#389] from 127.0.0.1:39592 - TcpServer.cc:80
+20251202 09:23:06.235699Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#390] from 127.0.0.1:39596 - TcpServer.cc:80
+20251202 09:23:06.235860Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#391] from 127.0.0.1:39610 - TcpServer.cc:80
+20251202 09:23:06.336822Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#392] from 127.0.0.1:39620 - TcpServer.cc:80
+20251202 09:23:06.337186Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#393] from 127.0.0.1:39622 - TcpServer.cc:80
+20251202 09:23:06.337218Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#394] from 127.0.0.1:39624 - TcpServer.cc:80
+20251202 09:23:06.337598Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#395] from 127.0.0.1:39628 - TcpServer.cc:80
+20251202 09:23:06.337828Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#396] from 127.0.0.1:39644 - TcpServer.cc:80
+20251202 09:23:06.337907Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#397] from 127.0.0.1:39654 - TcpServer.cc:80
+20251202 09:23:06.338294Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#398] from 127.0.0.1:39666 - TcpServer.cc:80
+20251202 09:23:06.338319Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#399] from 127.0.0.1:39682 - TcpServer.cc:80
+20251202 09:23:06.338482Z 13190 INFO  TcpServer::newConnection [ChatServer] - new connection [ChatServer-127.0.0.1:6000#400] from 127.0.0.1:39690 - TcpServer.cc:80
+20251202 09:23:34.400437Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#211 - TcpServer.cc:109
+20251202 09:23:34.414087Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#201 - TcpServer.cc:109
+20251202 09:23:34.414114Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#202 - TcpServer.cc:109
+20251202 09:23:34.414132Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#203 - TcpServer.cc:109
+20251202 09:23:34.417750Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#208 - TcpServer.cc:109
+20251202 09:23:34.417756Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#204 - TcpServer.cc:109
+20251202 09:23:34.417758Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#207 - TcpServer.cc:109
+20251202 09:23:34.417900Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#205 - TcpServer.cc:109
+20251202 09:23:34.417932Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#210 - TcpServer.cc:109
+20251202 09:23:34.418032Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#206 - TcpServer.cc:109
+20251202 09:23:34.418260Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#209 - TcpServer.cc:109
+20251202 09:23:34.495664Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#213 - TcpServer.cc:109
+20251202 09:23:34.495689Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#215 - TcpServer.cc:109
+20251202 09:23:34.495783Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#217 - TcpServer.cc:109
+20251202 09:23:34.518157Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#212 - TcpServer.cc:109
+20251202 09:23:34.518169Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#218 - TcpServer.cc:109
+20251202 09:23:34.518171Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#214 - TcpServer.cc:109
+20251202 09:23:34.518270Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#216 - TcpServer.cc:109
+20251202 09:23:34.521683Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#220 - TcpServer.cc:109
+20251202 09:23:34.521694Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#221 - TcpServer.cc:109
+20251202 09:23:34.521749Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#219 - TcpServer.cc:109
+20251202 09:23:34.596443Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#225 - TcpServer.cc:109
+20251202 09:23:34.596459Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#228 - TcpServer.cc:109
+20251202 09:23:34.618452Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#224 - TcpServer.cc:109
+20251202 09:23:34.618523Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#229 - TcpServer.cc:109
+20251202 09:23:34.618532Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#226 - TcpServer.cc:109
+20251202 09:23:34.622085Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#223 - TcpServer.cc:109
+20251202 09:23:34.622098Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#231 - TcpServer.cc:109
+20251202 09:23:34.622100Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#227 - TcpServer.cc:109
+20251202 09:23:34.622190Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#222 - TcpServer.cc:109
+20251202 09:23:34.622448Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#230 - TcpServer.cc:109
+20251202 09:23:34.699586Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#236 - TcpServer.cc:109
+20251202 09:23:34.699616Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#241 - TcpServer.cc:109
+20251202 09:23:34.699636Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#232 - TcpServer.cc:109
+20251202 09:23:34.721549Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#233 - TcpServer.cc:109
+20251202 09:23:34.725711Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#240 - TcpServer.cc:109
+20251202 09:23:34.725724Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#235 - TcpServer.cc:109
+20251202 09:23:34.725737Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#239 - TcpServer.cc:109
+20251202 09:23:34.725762Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#234 - TcpServer.cc:109
+20251202 09:23:34.725929Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#237 - TcpServer.cc:109
+20251202 09:23:34.725993Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#238 - TcpServer.cc:109
+20251202 09:23:34.801890Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#244 - TcpServer.cc:109
+20251202 09:23:34.801979Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#248 - TcpServer.cc:109
+20251202 09:23:34.808000Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#242 - TcpServer.cc:109
+20251202 09:23:34.808100Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#251 - TcpServer.cc:109
+20251202 09:23:34.825819Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#245 - TcpServer.cc:109
+20251202 09:23:34.825848Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#243 - TcpServer.cc:109
+20251202 09:23:34.825855Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#247 - TcpServer.cc:109
+20251202 09:23:34.829801Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#246 - TcpServer.cc:109
+20251202 09:23:34.829813Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#250 - TcpServer.cc:109
+20251202 09:23:34.829965Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#249 - TcpServer.cc:109
+20251202 09:23:34.925773Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#256 - TcpServer.cc:109
+20251202 09:23:34.925841Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#255 - TcpServer.cc:109
+20251202 09:23:34.930345Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#254 - TcpServer.cc:109
+20251202 09:23:34.930362Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#258 - TcpServer.cc:109
+20251202 09:23:34.930393Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#259 - TcpServer.cc:109
+20251202 09:23:34.930570Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#257 - TcpServer.cc:109
+20251202 09:23:34.930688Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#261 - TcpServer.cc:109
+20251202 09:23:34.930693Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#253 - TcpServer.cc:109
+20251202 09:23:34.930744Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#260 - TcpServer.cc:109
+20251202 09:23:34.930896Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#252 - TcpServer.cc:109
+20251202 09:23:35.009438Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#263 - TcpServer.cc:109
+20251202 09:23:35.009632Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#265 - TcpServer.cc:109
+20251202 09:23:35.031827Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#270 - TcpServer.cc:109
+20251202 09:23:35.031852Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#264 - TcpServer.cc:109
+20251202 09:23:35.031945Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#267 - TcpServer.cc:109
+20251202 09:23:35.033851Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#262 - TcpServer.cc:109
+20251202 09:23:35.033862Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#271 - TcpServer.cc:109
+20251202 09:23:35.033867Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#266 - TcpServer.cc:109
+20251202 09:23:35.034096Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#269 - TcpServer.cc:109
+20251202 09:23:35.034239Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#268 - TcpServer.cc:109
+20251202 09:23:35.133611Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#277 - TcpServer.cc:109
+20251202 09:23:35.134731Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#280 - TcpServer.cc:109
+20251202 09:23:35.134749Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#273 - TcpServer.cc:109
+20251202 09:23:35.136660Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#272 - TcpServer.cc:109
+20251202 09:23:35.136725Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#275 - TcpServer.cc:109
+20251202 09:23:35.137177Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#274 - TcpServer.cc:109
+20251202 09:23:35.137650Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#276 - TcpServer.cc:109
+20251202 09:23:35.137710Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#278 - TcpServer.cc:109
+20251202 09:23:35.137714Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#279 - TcpServer.cc:109
+20251202 09:23:35.137910Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#281 - TcpServer.cc:109
+20251202 09:23:35.233864Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#283 - TcpServer.cc:109
+20251202 09:23:35.233880Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#287 - TcpServer.cc:109
+20251202 09:23:35.234052Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#286 - TcpServer.cc:109
+20251202 09:23:35.237634Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#289 - TcpServer.cc:109
+20251202 09:23:35.237656Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#285 - TcpServer.cc:109
+20251202 09:23:35.237880Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#282 - TcpServer.cc:109
+20251202 09:23:35.237897Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#290 - TcpServer.cc:109
+20251202 09:23:35.237899Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#291 - TcpServer.cc:109
+20251202 09:23:35.237903Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#288 - TcpServer.cc:109
+20251202 09:23:35.237905Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#284 - TcpServer.cc:109
+20251202 09:23:35.329589Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#295 - TcpServer.cc:109
+20251202 09:23:35.329611Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#292 - TcpServer.cc:109
+20251202 09:23:35.341943Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#294 - TcpServer.cc:109
+20251202 09:23:35.341966Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#296 - TcpServer.cc:109
+20251202 09:23:35.342019Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#293 - TcpServer.cc:109
+20251202 09:23:35.342115Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#299 - TcpServer.cc:109
+20251202 09:23:35.342166Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#297 - TcpServer.cc:109
+20251202 09:23:35.342238Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#300 - TcpServer.cc:109
+20251202 09:23:35.342319Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#301 - TcpServer.cc:109
+20251202 09:23:35.342324Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#298 - TcpServer.cc:109
+20251202 09:23:35.426562Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#302 - TcpServer.cc:109
+20251202 09:23:35.426575Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#307 - TcpServer.cc:109
+20251202 09:23:35.426725Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#309 - TcpServer.cc:109
+20251202 09:23:35.442131Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#303 - TcpServer.cc:109
+20251202 09:23:35.446105Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#304 - TcpServer.cc:109
+20251202 09:23:35.446194Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#306 - TcpServer.cc:109
+20251202 09:23:35.446198Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#305 - TcpServer.cc:109
+20251202 09:23:35.446271Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#310 - TcpServer.cc:109
+20251202 09:23:35.446410Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#308 - TcpServer.cc:109
+20251202 09:23:35.446461Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#311 - TcpServer.cc:109
+20251202 09:23:35.530144Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#314 - TcpServer.cc:109
+20251202 09:23:35.530225Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#320 - TcpServer.cc:109
+20251202 09:23:35.534446Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#315 - TcpServer.cc:109
+20251202 09:23:35.534458Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#312 - TcpServer.cc:109
+20251202 09:23:35.534579Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#319 - TcpServer.cc:109
+20251202 09:23:35.546009Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#318 - TcpServer.cc:109
+20251202 09:23:35.546020Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#316 - TcpServer.cc:109
+20251202 09:23:35.546023Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#313 - TcpServer.cc:109
+20251202 09:23:35.549062Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#317 - TcpServer.cc:109
+20251202 09:23:35.549072Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#321 - TcpServer.cc:109
+20251202 09:23:35.634700Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#325 - TcpServer.cc:109
+20251202 09:23:35.649899Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#324 - TcpServer.cc:109
+20251202 09:23:35.649912Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#322 - TcpServer.cc:109
+20251202 09:23:35.649915Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#326 - TcpServer.cc:109
+20251202 09:23:35.649997Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#323 - TcpServer.cc:109
+20251202 09:23:35.650269Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#331 - TcpServer.cc:109
+20251202 09:23:35.650318Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#330 - TcpServer.cc:109
+20251202 09:23:35.650322Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#327 - TcpServer.cc:109
+20251202 09:23:35.650552Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#328 - TcpServer.cc:109
+20251202 09:23:35.650724Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#329 - TcpServer.cc:109
+20251202 09:23:35.736690Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#339 - TcpServer.cc:109
+20251202 09:23:35.736713Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#332 - TcpServer.cc:109
+20251202 09:23:35.736764Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#341 - TcpServer.cc:109
+20251202 09:23:35.749779Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#335 - TcpServer.cc:109
+20251202 09:23:35.749974Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#336 - TcpServer.cc:109
+20251202 09:23:35.750218Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#337 - TcpServer.cc:109
+20251202 09:23:35.750232Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#334 - TcpServer.cc:109
+20251202 09:23:35.750236Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#333 - TcpServer.cc:109
+20251202 09:23:35.750431Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#338 - TcpServer.cc:109
+20251202 09:23:35.754026Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#340 - TcpServer.cc:109
+20251202 09:23:35.827943Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#343 - TcpServer.cc:109
+20251202 09:23:35.827957Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#348 - TcpServer.cc:109
+20251202 09:23:35.827961Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#345 - TcpServer.cc:109
+20251202 09:23:35.840761Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#342 - TcpServer.cc:109
+20251202 09:23:35.840877Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#349 - TcpServer.cc:109
+20251202 09:23:35.840984Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#350 - TcpServer.cc:109
+20251202 09:23:35.854053Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#347 - TcpServer.cc:109
+20251202 09:23:35.854078Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#346 - TcpServer.cc:109
+20251202 09:23:35.854190Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#344 - TcpServer.cc:109
+20251202 09:23:35.856499Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#351 - TcpServer.cc:109
+20251202 09:23:35.938108Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#361 - TcpServer.cc:109
+20251202 09:23:35.944052Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#352 - TcpServer.cc:109
+20251202 09:23:35.944074Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#355 - TcpServer.cc:109
+20251202 09:23:35.957742Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#354 - TcpServer.cc:109
+20251202 09:23:35.957780Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#353 - TcpServer.cc:109
+20251202 09:23:35.957785Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#360 - TcpServer.cc:109
+20251202 09:23:35.957788Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#356 - TcpServer.cc:109
+20251202 09:23:35.957817Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#358 - TcpServer.cc:109
+20251202 09:23:35.957992Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#357 - TcpServer.cc:109
+20251202 09:23:35.958013Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#359 - TcpServer.cc:109
+20251202 09:23:36.047551Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#368 - TcpServer.cc:109
+20251202 09:23:36.047585Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#365 - TcpServer.cc:109
+20251202 09:23:36.047642Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#370 - TcpServer.cc:109
+20251202 09:23:36.057715Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#366 - TcpServer.cc:109
+20251202 09:23:36.057727Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#364 - TcpServer.cc:109
+20251202 09:23:36.057786Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#367 - TcpServer.cc:109
+20251202 09:23:36.057809Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#362 - TcpServer.cc:109
+20251202 09:23:36.058001Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#363 - TcpServer.cc:109
+20251202 09:23:36.058007Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#371 - TcpServer.cc:109
+20251202 09:23:36.058106Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#369 - TcpServer.cc:109
+20251202 09:23:36.140484Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#379 - TcpServer.cc:109
+20251202 09:23:36.140512Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#381 - TcpServer.cc:109
+20251202 09:23:36.140658Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#377 - TcpServer.cc:109
+20251202 09:23:36.161860Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#380 - TcpServer.cc:109
+20251202 09:23:36.162040Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#373 - TcpServer.cc:109
+20251202 09:23:36.162060Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#378 - TcpServer.cc:109
+20251202 09:23:36.162761Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#374 - TcpServer.cc:109
+20251202 09:23:36.162829Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#375 - TcpServer.cc:109
+20251202 09:23:36.162862Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#372 - TcpServer.cc:109
+20251202 09:23:36.163501Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#376 - TcpServer.cc:109
+20251202 09:23:36.242280Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#382 - TcpServer.cc:109
+20251202 09:23:36.242295Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#386 - TcpServer.cc:109
+20251202 09:23:36.242431Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#389 - TcpServer.cc:109
+20251202 09:23:36.242491Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#388 - TcpServer.cc:109
+20251202 09:23:36.255514Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#387 - TcpServer.cc:109
+20251202 09:23:36.255691Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#383 - TcpServer.cc:109
+20251202 09:23:36.255710Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#390 - TcpServer.cc:109
+20251202 09:23:36.264124Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#384 - TcpServer.cc:109
+20251202 09:23:36.265852Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#391 - TcpServer.cc:109
+20251202 09:23:36.265896Z 13190 INFO  TcpServer::removeConnectionInLoop [ChatServer] - connection ChatServer-127.0.0.1:6000#385 - TcpServer.cc:109
+20251202 09:23:36.3
